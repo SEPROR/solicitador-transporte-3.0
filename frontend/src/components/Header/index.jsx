@@ -40,9 +40,21 @@ export function Header() {
         <div className={styles.mainHeaderContainer}>
           <div className={styles.flexBetween}>
 
-            <div className={styles.brandContainer}>
-              <img src="/images/logo.png" alt="Logo" className={styles.logo} />
-            </div>
+            <div className={styles.brand}>
+                        <div className={styles.brandMark}>
+                          <img
+                            src="/images/logo.png"
+                            alt="Logo Secretaria de Produção Rural"
+                            className={styles.brandLogo} // ou styles['brand-logo']
+                          />
+                        </div>
+                        <div>
+                          <p className={styles.brandName}>SEPROR</p>
+                          <p className={styles.brandDescription}>
+                            Secretaria de Produção Rural
+                          </p>
+                        </div>
+                      </div>
 
             <div className={styles.rightSection}>
             <div className={styles.userWrapper} ref={ref}>
@@ -145,6 +157,7 @@ export function Header() {
             <div className={styles.secondaryBrandContainer}>
               <img src="/images/seprorazul.png" alt="Outra Logo" className={styles.secondaryLogo} />
             </div>
+            
           </div>
 
           </div>

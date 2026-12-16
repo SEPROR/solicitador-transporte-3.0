@@ -2,7 +2,7 @@ import { useState } from 'react';
 import SolicitacaoManager from '../SolicitacaoManager';
 import styles from './index.module.css';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:2999';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.12';
 
 export function SolicitacoesSection({ titulo, solicitacoes, authData, onAtualizar, visivel }) {
   const [excluindoId, setExcluindoId] = useState(null);

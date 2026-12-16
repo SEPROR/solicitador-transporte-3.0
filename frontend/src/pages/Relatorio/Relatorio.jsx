@@ -8,7 +8,7 @@ import Pagination from "../../components/Pagination";
 import SolicitacaoModal from "../../components/SolicitacaoModal";
 import styles from "./index.module.css";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:2999";
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.12';
 
 const PAGE_SIZE = 6;
 const FUSO = "America/Manaus";

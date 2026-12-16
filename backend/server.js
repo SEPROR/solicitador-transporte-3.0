@@ -29,7 +29,7 @@ app.use(express.static('public'));
 
 app.use(cors({
   origin: [
-    "http://localhost:5173",
+    "http://10.46.1.12",
   ],
   credentials: true
 }));

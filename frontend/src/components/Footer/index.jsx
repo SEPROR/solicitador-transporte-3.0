@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import styles from './index.module.css';
 
 const Footer = () => {
@@ -13,11 +14,13 @@ const Footer = () => {
               <span>Ana Paula Matos Damasceno</span>
               <span>Ingrid Gabrielly Medeiros</span>
             </div>
+
             <div className={styles['footer-column']}>
-              <span className={styles['column-label']}>Suporte/Contato:</span>
-              <span>@gmail</span>
-            </div>
+              <Link to="/sobre-nos" className="footer-link">
+                Sobre nós
+              </Link>            </div>
           </div>
+          
           <div className={styles['footer-columns']}>
             <div className={styles['footer-column']}>
               <span className={styles['column-label']}>Supervisão:</span>

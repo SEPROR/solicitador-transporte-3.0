@@ -49,12 +49,73 @@
   justify-content: space-between;
 }
 
-/* Logo e Identidade */
+/* NOVO LOGO */
+
+.brand {
+    display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-left: 8rem;
+}
+/* 
+.brandMark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  background: #163f37;
+  border-radius: 50%;
+} */
+
+.brandMark {
+  width: 40px; 
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff00;
+  color: #fff;
+  font-size: 11px; 
+  font-weight: 700;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+  flex-shrink: 0;
+  overflow: hidden; /* Garante que a imagem respeite o formato circular */
+}
+
+.brandLogo,
+.brandMark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Ou 'cover', dependendo do formato do seu arquivo de logo */
+}
+
+.brandName {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.18em;
+}
+
+.brandDescription {
+  margin-top: 5px;
+  color: #6d7e78;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* Logo e Identidade antiga
 .brandContainer {
   display: flex;
   align-items: center;
   gap: 1.25rem;
-  margin-left: 8rem; /* Aumente ou diminua esse valor conforme necessário (ex: 2rem, 24px) */
+  margin-left: 8rem; Aumente ou diminua esse valor conforme necessário (ex: 2rem, 24px) 
 }
 
 .logo {
@@ -71,7 +132,7 @@
 .badgeText {
   font-size: 0.875rem;
   color: #6b7280;
-}
+} */
 
 /* Usuário e Menu Dropdown */
 .userWrapper {
@@ -319,4 +380,8 @@
   -webkit-user-select: none; /* Safari */
   -moz-user-select: none;    /* Firefox */
   -ms-user-select: none;     /* IE/Edge */
+}
+
+.secondaryBrandContainer {
+  visibility: hidden;
 }

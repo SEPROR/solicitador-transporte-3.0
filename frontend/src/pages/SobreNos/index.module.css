@@ -1,0 +1,525 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap");
+
+:global(*) {
+  box-sizing: border-box;
+}
+
+:global(html) {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:global(body) {
+  min-width: 320px;
+  margin: 0;
+  background: #f7f8f4;
+}
+
+:global(p),
+:global(h1),
+:global(h2),
+:global(h3),
+:global(blockquote) {
+  margin: 0;
+}
+
+:global(::selection) {
+  color: #fff;
+  background: #000000;
+}
+
+.page {
+  min-height: 100vh;
+  overflow: hidden;
+  color: #15332e;
+  background: #f7f8f4;
+  font-family: "DM Sans", sans-serif;
+}
+
+.container {
+  position: relative;
+  width: min(100%, 1240px);
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  padding: 32px 64px 112px;
+}
+
+.heroCircle {
+  position: absolute;
+  top: -192px;
+  right: -128px;
+  width: 520px;
+  height: 520px;
+  border: 100px solid #e8efea;
+  border-radius: 50%;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+/* 
+.brandMark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  background: #163f37;
+  border-radius: 50%;
+} */
+
+.brandMark {
+  width: 40px; 
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff00;
+  color: #fff;
+  font-size: 11px; 
+  font-weight: 700;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+  flex-shrink: 0;
+  overflow: hidden; /* Garante que a imagem respeite o formato circular */
+}
+
+.brandLogo,
+.brandMark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Ou 'cover', dependendo do formato do seu arquivo de logo */
+}
+
+.brandName {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.18em;
+}
+
+.brandDescription {
+  margin-top: 5px;
+  color: #6d7e78;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 56px;
+  align-items: end;
+}
+
+/* .eyebrow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 24px;
+  color: #000000;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  width: 32px;
+  height: 1px;
+  background: #000000;
+} */
+
+.title {
+  max-width: 850px;
+  color: #020617;
+  font-size:  122px;
+  font-weight: 600;
+  line-height: 0.88;
+}
+
+.title span {
+  display: block;
+  color: #1a3a6b;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 45px;
+}
+
+.introduction {
+  max-width: 670px;
+  margin-top: 36px;
+  color: #1d1f1ebe;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.leadership {
+  position: relative;
+  padding-left: 36px;
+  margin-bottom: 8px;
+  border-left: 1px solid #bbc9c3;
+}
+
+.leadershipDot {
+  position: absolute;
+  top: 0;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  background: #1a3a6b;
+  border-radius: 50%;
+}
+
+.manager {
+  margin-top: 16px;
+  color: #020617;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.role {
+  margin-top: 12px;
+  color: #000000e8;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.areas {
+  padding: 12px 64px;
+  color: #020617;
+  background: #f7f8f4;
+}
+
+.sectionHeading {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.areasLabel {
+  color: #1a3a6b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.sectionHeading h2 {
+  margin-top: 16px;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  min-height: 360px;
+  padding: 36px;
+  flex-direction: column;
+  color: #f7f8f4;
+  background: #1a3a6b;
+  border-radius: 2px;
+  transition: transform 300ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.green {
+  color: #176756;
+  background: #e3f2ee;
+}
+
+.orange {
+  color: #b96716;
+  background: #fff0d8;
+}
+
+.blue {
+  color: #2d5187;
+  background: #e5ecf7;
+}
+
+.number {
+  color: #96a49f;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+.cardHeading {
+  margin-top: 10px;
+}
+
+.cardHeading p {
+  color: #b96716;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.cardHeading h3 {
+  margin-top: 12px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.cardContent {
+  padding-top: 36px;
+  margin-top: auto;
+}
+
+/* .divider {
+  height: 1px;
+  margin: 20px 0;
+  background: #dde4e0;
+} */
+
+.description {
+  color: #f7f8f4ab;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.detailList {
+  margin: 16px 0 0;
+  padding-left: 20px;
+  list-style: disc;
+  color: #f7f8f4af;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.detailList li::marker {
+  color: #f7f8f4cc; /* cor do ponto */
+}
+
+.detailList li + li {
+  margin-top: 4px;
+}
+
+areas li {
+  display: flex;
+  gap: 12px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.commitment {
+  position: relative;
+  padding: 128px 64px;
+}
+
+.commitmentCircle {
+  position: absolute;
+  bottom: -170px;
+  left: -140px;
+  width: 360px;
+  height: 360px;
+  border: 70px solid #e9efea;
+  border-radius: 50%;
+}
+
+.commitmentGrid {
+  display: grid;
+  grid-template-columns: 0.55fr 1.45fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.commitmentLabel {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.commitmentLabel p {
+  color: #1a3a6b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.arrow {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: #1a3a6b;
+  border: 1px solid #bfcbc6;
+  border-radius: 50%;
+}
+
+.arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+.commitment blockquote {
+  max-width: 900px;
+  color: #020617;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.commitment blockquote em {
+  color: #1a3a6b;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+}
+
+.signature {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 48px;
+}
+
+.signature span {
+  width: 48px;
+  height: 1px;
+  background: #000000;
+}
+
+.signature p {
+  color: #1a3a6b;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 960px) {
+  .hero,
+  .areas,
+  .commitment {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .heroGrid,
+  .commitmentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership {
+    max-width: 300px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 28px 24px 80px;
+  }
+
+  .areas {
+    padding: 80px 24px;
+  }
+
+  .commitment {
+    padding: 96px 24px;
+  }
+
+  .heroCircle {
+    top: -150px;
+    right: -190px;
+    width: 390px;
+    height: 390px;
+    border-width: 75px;
+  }
+
+  .brand {
+    margin-bottom: 64px;
+  }
+
+  .title {
+    font-size: clamp(52px, 17vw, 76px);
+  }
+
+  .introduction {
+    font-size: 18px;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionIntroduction {
+    justify-self: start;
+  }
+
+  .sectionHeading h2 {
+    font-size: 40px;
+  }
+
+  .card {
+    min-height: 430px;
+    padding: 28px;
+  }
+
+  .commitment blockquote {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+}

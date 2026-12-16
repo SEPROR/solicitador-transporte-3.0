@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { MapPin } from 'lucide-react';
 import styles from './index.module.css';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:2999';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.12';
 
 export default function AddressInput({ name, value, onChange, placeholder, className }) {
   const [sugestoes, setSugestoes] = useState([]);

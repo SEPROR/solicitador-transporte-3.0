@@ -50,7 +50,7 @@ export default function LoginPage() {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:2999'
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.12';
 
 const handleSubmit = async (e) => {
   e.preventDefault()

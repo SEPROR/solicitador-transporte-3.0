@@ -7,6 +7,7 @@ import Manager from '../pages/Manager/Manager';
 import Relatorio from '../pages/Relatorio/Relatorio';
 import Motoristas from '../pages/Motorista/Motorista';
 import Login from '../pages/Login/Login';
+import SobreNos from '../pages/SobreNos/SobreNos';
 
 const AppRoutes = () => {
   return (
@@ -14,6 +15,7 @@ const AppRoutes = () => {
       <AuthProvider>
         <Routes>
           <Route path="/" element={<Login />} />
+          <Route path="/sobre-nos" element={<SobreNos />} />
 
           {/* Acessível a qualquer usuário autenticado */}
           <Route
