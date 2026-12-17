@@ -6,7 +6,7 @@ import StatusFilter from '../../components/StatusFilter';
 import SolicitacoesSection from '../../components/SolicitacoesSection';
 import styles from './index.module.css';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.12';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://10.46.1.12';
 
 export default function Manager() {
   const navigate = useNavigate();
