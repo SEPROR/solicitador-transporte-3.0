@@ -48,6 +48,19 @@
   margin-bottom: 2px;
 }
 
+.footer-link {
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 2px;
+  text-decoration: underline;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: #1a6e9e;
+  text-decoration: underline;
+}
+
 .footer-brand {
   display: flex;
   align-items: center;

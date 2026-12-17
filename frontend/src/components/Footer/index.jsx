@@ -16,7 +16,7 @@ const Footer = () => {
             </div>
 
             <div className={styles['footer-column']}>
-              <Link to="/sobre-nos" className="footer-link">
+              <Link to="/sobre-nos" className={styles['footer-link']}>
                 Sobre nós
               </Link>            </div>
           </div>
